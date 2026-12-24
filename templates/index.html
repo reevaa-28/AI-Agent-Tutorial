@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Agent | General AI Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>✦ AI Agent</h2>
+
+            <button class="new-chat" onclick="clearChat()">
+                + New Chat
+            </button>
+
+            <div class="sidebar-bottom">
+                <p>Powered by Hugging Face</p>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+
+            <!-- Header -->
+            <header class="chat-header">
+
+                <h3>General AI Assistant</h3>
+
+                <span class="status" id="connectionStatus">
+                    ● Ready
+                </span>
+
+            </header>
+
+
+            <!-- Chat Messages -->
+            <section class="chat-messages" id="chatMessages">
+
+                <div class="welcome-message">
+
+                    <h1>How can I help you today?</h1>
+
+                    <p>
+                        Ask me anything. Let's learn something new!
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- User Input Area -->
+            <div class="input-area">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask me anything..."
+                    autocomplete="off"
+                >
+
+                <button
+                    id="sendButton"
+                    onclick="sendMessage()"
+                >
+                    Send ↑
+                </button>
+
+            </div>
+
+
+            <!-- Footer -->
+            <p class="footer-text">
+                AI can make mistakes. Verify important information.
+            </p>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script
+        type="module"
+        src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+</html>
